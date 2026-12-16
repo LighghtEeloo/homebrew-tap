@@ -1,6 +1,6 @@
 cask "scrollsnap" do
-  version "3.1.0"
-  sha256 "bf60846504fca7559f990b94cd56806f656b8a1e2beb7d34237246ed58bbdf71"
+  version "3.3.0"
+  sha256 "b8eeb8cb71781ae3515961daecc630ad63a8b3e6b4f8cde02b157c0c5b2e5bd6"
 
   url "https://github.com/Brkgng/ScrollSnap/releases/download/#{version}/ScrollSnap_#{version}.zip"
   name "ScrollSnap"
