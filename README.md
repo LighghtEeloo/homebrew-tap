@@ -1,37 +1,60 @@
 # homebrew-tap
 
-Personal Homebrew tap for [LighghtEeloo](https://github.com/LighghtEeloo)'s macOS apps and CLI tools.
+Personal Homebrew tap for [LighghtEeloo](https://github.com/LighghtEeloo)'s projects and selected third-party tools.
 
 ## Packages
+
+### Projects
 
 | Package | Type | Description |
 | --- | --- | --- |
 | [Picnic](https://github.com/LighghtEeloo/picnic) | Cask | Companion reader for printed Japanese manga (macOS 14+, Universal) |
+| [charcoal-dict](https://github.com/LighghtEeloo/charcoal) | Formula | Command-line dictionary using the Youdao dict API |
+| [blooming-blockery](https://github.com/photonfoxlime/bb) | Formula | Structured document editor for designers and developers |
+
+### Selected Third-Party
+
+| Package | Type | Description |
+| --- | --- | --- |
+| [ScrollSnap](https://github.com/Brkgng/ScrollSnap) | Cask | Capture and stitch scrolling screenshots (macOS 14+, Universal) |
+| [iChm](https://github.com/vit9696/iChm) | Cask | CHM file reader |
+
+> Third-party casks download official upstream releases and are maintained independently of their upstream projects.
 
 ## Install
 
-```sh
-brew install --cask lighghteeloo/tap/picnic
-```
-
-Or tap first:
+Tap once:
 
 ```sh
 brew tap lighghteeloo/tap
-brew install --cask picnic
+```
+
+Then install any package:
+
+```sh
+# Casks
+brew install --cask lighghteeloo/tap/picnic
+brew install --cask lighghteeloo/tap/scrollsnap
+brew install --cask lighghteeloo/tap/ichm
+
+# Formulae
+brew install lighghteeloo/tap/charcoal-dict
+brew install lighghteeloo/tap/blooming-blockery
 ```
 
 ## Upgrade
 
 ```sh
 brew update
-brew upgrade --cask lighghteeloo/tap/picnic
+brew upgrade
 ```
 
 ## Uninstall
 
 ```sh
 brew uninstall --cask lighghteeloo/tap/picnic
+# or for a formula:
+brew uninstall lighghteeloo/tap/charcoal-dict
 ```
 
-Pass `--zap` only if you also want to remove Picnic's saved pages, preferences, and optional VOICEVOX cache.
+Pass `--zap` to `brew uninstall --cask` only if you also want to remove an app's local preferences, caches, and saved data.
