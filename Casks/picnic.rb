@@ -1,6 +1,6 @@
 cask "picnic" do
-  version "0.0.8"
-  sha256 "e57dd3567ba77d46cc1c40ced53636f580f15d550a84b4814b2594232579f450"
+  version "0.0.10"
+  sha256 "a75cf454c3d0a76dea200aa6dd87971afda57f15ee49743a343aadccb664ea7d"
 
   url "https://github.com/LighghtEeloo/picnic/releases/download/v#{version}/Picnic-#{version}.zip"
   name "Picnic"
@@ -22,6 +22,7 @@ cask "picnic" do
     "~/Library/Application Support/Picnic",
     "~/Library/Caches/Picnic",
     "~/Library/Preferences/io.github.lighghteeloo.picnic.plist",
+    "~/Library/Preferences/io.github.lighghteeloo.picnic.settings.plist",
     "~/Library/Saved Application State/io.github.lighghteeloo.picnic.savedState",
   ]
 end
