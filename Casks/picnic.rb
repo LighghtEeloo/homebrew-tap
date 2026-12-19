@@ -1,6 +1,6 @@
 cask "picnic" do
-  version "0.0.10"
-  sha256 "a75cf454c3d0a76dea200aa6dd87971afda57f15ee49743a343aadccb664ea7d"
+  version "0.0.11"
+  sha256 "558b43c34614ffd30d9aaf8de31e8059666c57b293dedd8272eb477358a29523"
 
   url "https://github.com/LighghtEeloo/picnic/releases/download/v#{version}/Picnic-#{version}.zip"
   name "Picnic"
