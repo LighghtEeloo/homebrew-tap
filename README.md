@@ -12,6 +12,7 @@ Personal Homebrew tap for [LighghtEeloo](https://github.com/LighghtEeloo)'s proj
 | [Picnic](https://github.com/LighghtEeloo/picnic) | Cask | Companion reader for printed Japanese manga (macOS 14+, Universal) |
 | [charcoal-dict](https://github.com/LighghtEeloo/charcoal) | Formula | Command-line dictionary using the Youdao dict API |
 | [blooming-blockery](https://github.com/photonfoxlime/bb) | Formula | Structured document editor for designers and developers |
+| [bibilili-cache](https://github.com/LighghtEeloo/bibilili) | Formula | Local cache companion service for the Bibilili browser extension |
 
 ### Selected Third-Party
 
@@ -42,6 +43,7 @@ brew install --cask lighghteeloo/tap/ichm
 # Formulae
 brew install lighghteeloo/tap/charcoal-dict
 brew install lighghteeloo/tap/blooming-blockery
+brew install lighghteeloo/tap/bibilili-cache
 ```
 
 ## Upgrade
