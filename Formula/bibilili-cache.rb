@@ -1,7 +1,7 @@
 class BibililiCache < Formula
   desc "Local cache companion service for the Bibilili browser extension"
   homepage "https://github.com/LighghtEeloo/bibilili"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   depends_on "ffmpeg"
@@ -9,23 +9,23 @@ class BibililiCache < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.0/bibilili-cache-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2d2ab7d074314b1bef4ef5ef70afdcb194524fa21cc942d15a95b3dd513217a8"
+      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.1/bibilili-cache-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a41e01cb98aadf9f311c3aaf6f72df4a2b5f727d6f0bbe4855a53f4289892669"
     end
     on_intel do
-      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.0/bibilili-cache-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ae64d9e1dea44c8289854202e2f0ab63177b22ea0aeacb91148bd0e105789a61"
+      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.1/bibilili-cache-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "51209d4901aac25d43b66a860e28c229a786f1c55872abb4bd68e1f4b429a388"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.0/bibilili-cache-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "47553dfc2d1f04738bc7576a2338b7edcfc48711b0f453197c83530cdce8f1b8"
+      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.1/bibilili-cache-0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "fef7210dc45c8af6da340bc979f39204ad470f91b3e2382088ec4999b9b61df5"
     end
     on_intel do
-      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.0/bibilili-cache-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8b1032078fa5f141363e7bcc3d0d8ef550252f1d2b3c446052fd03ccd7cd038c"
+      url "https://github.com/LighghtEeloo/bibilili/releases/download/cache-v0.1.1/bibilili-cache-0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ef34150582c9c6cf99f14c5e0ec87f0e969915b685a6f3af8239873cce6eef4f"
     end
   end
 
