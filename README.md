@@ -9,6 +9,7 @@ Personal Homebrew tap for [LighghtEeloo](https://github.com/LighghtEeloo)'s proj
 | Package | Type | Description |
 | --- | --- | --- |
 | [Per Window IME](https://github.com/LighghtEeloo/per-window-ime) | Cask | Remember the keyboard input source for each window (macOS 13+, Universal) |
+| [Signal Tray](https://github.com/LighghtEeloo/signal-tray) | Cask | Unofficial menu bar companion for Signal Desktop (macOS 13+, Universal) |
 | [Picnic](https://github.com/LighghtEeloo/picnic) | Cask | Companion reader for printed Japanese manga (macOS 14+, Universal) |
 | [charcoal-dict](https://github.com/LighghtEeloo/charcoal) | Formula | Command-line dictionary using the Youdao dict API |
 | [blooming-blockery](https://github.com/photonfoxlime/bb) | Formula | Structured document editor for designers and developers |
@@ -36,6 +37,7 @@ Then install any package:
 ```sh
 # Casks
 brew install --cask lighghteeloo/tap/per-window-ime
+brew install --cask lighghteeloo/tap/signal-tray
 brew install --cask lighghteeloo/tap/picnic
 brew install --cask lighghteeloo/tap/scrollsnap
 brew install --cask lighghteeloo/tap/ichm
